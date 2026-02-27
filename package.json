@@ -9,23 +9,25 @@
     "Developer Tools"
   ],
   "license": "MIT",
-  "preferences": [],
   "commands": [
     {
       "name": "start-server",
       "title": "Start Bridge Server",
+      "subtitle": "Raycast Bridge",
       "description": "Starts a local HTTP server for external Raycast control",
       "mode": "no-view"
     },
     {
       "name": "stop-server",
       "title": "Stop Bridge Server",
+      "subtitle": "Raycast Bridge",
       "description": "Stops the running bridge server",
       "mode": "no-view"
     },
     {
       "name": "status",
       "title": "Bridge Status",
+      "subtitle": "Raycast Bridge",
       "description": "Shows bridge server status in menu bar",
       "mode": "menu-bar",
       "interval": "30s"
